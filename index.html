@@ -15,9 +15,9 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif}a{text-decoration:none;c
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(38,9,15,.97)}
 .header-in{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{display:flex;align-items:center;gap:12px;min-width:0;flex:1 1 auto;overflow-wrap:normal}.brand>span:last-child{min-width:0}
-.brand-mark{width:44px;height:44px;flex:0 0 44px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:17px;font-weight:700;color:var(--gold2)}
+.brand-mark{width:44px;height:44px;flex:0 0 44px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold2)}.brand-mark svg{width:28px;height:28px;display:block}
 .brand-name{font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:700;color:#F7F3E8;white-space:nowrap;line-height:1.15}
-.brand-sub{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.brand-sub{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);white-space:nowrap;overflow-wrap:normal}
 nav.main{display:flex;align-items:center;gap:28px;flex:0 0 auto;min-width:0}nav.main a{color:#F0E4DA;font-size:14.5px;font-weight:500;padding:10px 2px}
 .btn-wa{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px;min-height:46px;box-shadow:0 8px 22px rgba(31,170,85,.28);white-space:nowrap;overflow-wrap:normal;flex:0 0 auto}
 .btn-wa svg{width:19px;height:19px;flex:0 0 19px;fill:#fff}.btn-wa.big{font-size:17px;padding:16px 34px;min-height:56px}
@@ -62,7 +62,7 @@ footer{background:var(--ink);color:#E8D9C2;padding:68px 0 40px}
 @media(max-width:380px){.header-in{padding:10px 12px;gap:8px}.brand{gap:8px}.brand-mark{width:34px;height:34px;flex:0 0 34px;font-size:13px}.brand-name{font-size:15px}.brand-sub{font-size:7px;letter-spacing:.1em}nav.main a.btn-wa{padding:8px 13px;font-size:13.5px;min-height:38px;gap:6px}nav.main a.btn-wa svg{width:16px;height:16px;flex:0 0 16px}.hero{padding:126px 0 92px}.hero h1{font-size:37px}}
 </style></head><body>
 <header><div class="header-in">
-<a class="brand" href="#inicio"><span class="brand-mark">EL</span><span><span class="brand-name">Dr. Edson Lemos</span><br><span class="brand-sub">Advocacia · Manaus/AM</span></span></a>
+<a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="7" r="2.2" fill="currentColor" stroke="none"/><path d="M24 9v27"/><path d="M8 13h32"/><path d="M8 13l-5 11M8 13l5 11"/><path d="M3 24h10c-.7 3.4-2.6 5-5 5s-4.3-1.6-5-5Z" fill="currentColor" stroke="none"/><path d="M40 13l-5 11M40 13l5 11"/><path d="M35 24h10c-.7 3.4-2.6 5-5 5s-4.3-1.6-5-5Z" fill="currentColor" stroke="none"/><path d="M17 40h14"/><path d="M20 36h8l1.5 4h-11Z" fill="currentColor" stroke="none"/></svg></span><span><span class="brand-name">Dr. Edson Lemos</span><br><span class="brand-sub">Advocacia · OAB/AM 20.532</span></span></a>
 <nav class="main"><a href="#areas">Áreas de atuação</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><a class="btn-wa" href="https://wa.me/5592986275474?text=Ol%C3%A1%2C%20doutor%20Edson.%20Vim%20pelo%20seu%20site%20e%20quero%20falar%20sobre%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>WhatsApp</a></nav>
 </div></header>
 <section class="hero" id="inicio"><div class="hero-mono">EL</div><div class="hero-in"><div class="hero-rule"></div>
